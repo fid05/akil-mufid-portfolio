@@ -91,6 +91,7 @@ Skills are grouped as powers named after Malay crafts: the keris for code, batik
 | #05 | **Citra Nusantara website**: Malay heritage site for UTP's poetry club | HTML, CSS, JavaScript, Web Audio |
 | #06 | **ASFARM**: storefront for a local aquaculture farm | HTML, CSS, JavaScript |
 | #07 | **E-POL 5 Pocket Book**: cloud-backed pocket book web app | Firebase, Firestore |
+| #08 | **STEMXPLORE**: STEM learning platform with live multiplayer quizzes ([demo](https://fid05.github.io/stemxplore/)) | React, TypeScript, Firebase, Tailwind CSS |
 
 ## Highlights
 
