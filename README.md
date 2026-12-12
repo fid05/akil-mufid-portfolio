@@ -92,6 +92,7 @@ Skills are grouped as powers named after Malay crafts: the keris for code, batik
 | #06 | **ASFARM**: storefront for a local aquaculture farm | HTML, CSS, JavaScript |
 | #07 | **E-POL 5 Pocket Book**: cloud-backed pocket book web app | Firebase, Firestore |
 | #08 | **STEMXPLORE**: STEM learning platform with live multiplayer quizzes ([demo](https://fid05.github.io/stemxplore/)) | React, TypeScript, Firebase, Tailwind CSS |
+| #09 | **E-Rekod**: investigation paper and evidence tracking with QR codes ([code](https://github.com/fid05/kesan)) | Next.js, TypeScript, PostgreSQL, Firebase |
 
 ## Highlights
 
